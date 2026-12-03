@@ -5,7 +5,7 @@ description = "Internal AI tutor/feedback service for the LMS (called only by co
 requires-python = ">=3.14"
 dependencies = [
     "fastapi>=0.165,<0.166",
-    "uvicorn>=0.54,<0.55",
+    "uvicorn>=0.54,<0.56",
     "pydantic>=2.12,<3",
 ]
 
